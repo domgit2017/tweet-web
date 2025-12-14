@@ -1,0 +1,135 @@
+    p {
+      font-family: arial;
+    }
+
+    body {
+      height: 1000px;
+    }
+
+    .logo {
+      width: 500px;
+    }
+
+    .happening {
+      font-weight: bold;
+      font-size: 70px;
+      margin-bottom: 0;
+      margin-left: 150px;
+    }
+
+    .join {
+      font-weight: bold;
+      font-size: 40px;
+    }
+
+    .search-bar {
+      width: 300px;
+      padding: 8px 12px;
+      border: 1px solid rgb(217, 214, 214);
+      border-radius: 20px;
+      margin-bottom: 15px;
+      cursor: pointer;
+    }
+
+    .search-bar:hover {
+      background-color: rgb(246, 248, 247);
+    }
+
+    .letter {
+      font-weight: 400;
+    }
+
+    .create-button {
+      background-color: black;
+      color: white;
+      width: 300px;
+      padding: 10px 12px;
+      border: 1px solid gray;
+      border-radius: 20px;
+      margin-bottom: 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .create-button:hover {
+      opacity: 0.8;
+
+    }
+
+    .signing {
+      color: gray;
+      width: 300px;
+      font-size: 12px;
+    }
+
+    .link {
+      text-decoration: none;
+      color: lightblue;
+    }
+
+    .link:hover {
+      text-decoration: underline;
+    }
+
+    .ready {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .sign-in-button,
+    .grok-button {
+      width: 300px;
+      padding: 8px 12px;
+      border: 1px solid gray;
+      border-radius: 20px;
+      margin-bottom: 15px;
+      background-color: white;
+      cursor: pointer;
+    }
+
+    .sign-in-button:hover,
+    .grok-button:hover {
+      background-color: rgb(247, 245, 245);
+    }
+
+    .about {
+      font-size: 12px;
+      border: none;
+      background-color: white;
+      border-right: 1px solid gray;
+      padding: 4px;
+      color: gray;
+    }
+
+    .others-div {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .main-div {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .bottoms {
+      width: 1200px;
+      align-items: center;
+    }
+
+    .bottomss {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .link {
+      color: gray;
+      text-decoration: none;
+    }
+
+    .link:hover {
+      text-decoration: underline;
+    }
